@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+.card{
+
+width:90%;
+max-width:700px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.2);
+
+border-radius:25px;
+
+padding:40px;
+
+color:white;
+
+text-align:center;
+
+box-shadow:0 15px 40px rgba(0,0,0,.4);
+
+animation:fade 1.5s ease;
+
+}
+
+h1{
+
+font-size:42px;
+
+margin-bottom:15px;
+
+color:#ffb6c1;
+
+}
+
+h2{
+
+font-weight:300;
+
+margin-bottom:30px;
+
+}
+
+p{
+
+line-height:1.9;
+
+font-size:18px;
+
+margin-bottom:18px;
+
+color:#f5f5f5;
+
+}
+
+button{
+
+padding:15px 35px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:50px;
+
+background:#ff4d6d;
+
+color:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+margin-top:20px;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+background:#ff1f4d;
+
+}
+
+#message{
+
+display:none;
+
+margin-top:30px;
+
+animation:fade 1s;
+
+}
+
+.signature{
+
+margin-top:25px;
+
+font-size:22px;
+
+color:#ffd166;
+
+}
+
+.heart{
+
+position:absolute;
+
+color:#ff6b81;
+
+animation:float 8s linear infinite;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>❤️ Priyanshi ❤️</h1>
+
+<h2>I Just Want To Say...</h2>
+
+<button onclick="showMessage()">Open My Heart</button>
+
+<div id="message">
+
+<p>
+
+Koi vyakti aapna mate ketli important hoy chhe,
+e ghani vaar tyare samjay chhe jyare e vyakti naraj thai jay.
+
+</p>
+
+<p>
+
+Je thayu ena thi tane khotu lagyu,
+ane eno mane kharekhar afsos chhe.
+
+Hu mari bhul ne justify karva nathi magto.
+
+Bas etlu kahvu chhu...
+
+</p>
+
+<p>
+
+Tu mara mate khub special chhe.
+
+Hu nathi ichchhto ke koi nani misunderstanding
+aapda vachche distance lave.
+
+</p>
+
+<p>
+
+Hu perfect nathi.
+
+Pan hu promise karu chhu ke
+hu mari bhul mathi shikhish
+ane taro trust fari thi jitva mate
+hamesha prayatna karish.
+
+</p>
+
+<p>
+
+Aa webpage no hetu tane pressure aapvano nathi.
+
+Bas etlu janavvu chhe...
+
+<strong>
+
+Taru smile mara mate ghanu important chhe.
+
+</strong>
+
+😊❤️
+
+</p>
+
+<div class="signature">
+
+Forever Respect,<br>
+
+<b>— Kush ❤️</b>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function showMessage(){
+
+document.getElementById("message").style.display="block";
+
+}
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(15+Math.random()*25)+"px";
+
+heart.style.animationDuration=(5+Math.random()*6)+"s";
+
+heart.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
